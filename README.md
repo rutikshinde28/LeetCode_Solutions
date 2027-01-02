@@ -18,8 +18,8 @@ I regularly practice LeetCode problems to strengthen my programming skills and p
 - **Language:** C++
 
 ## 🤝 Connect With Me
-- **GitHub:** [GitHub Link](https://github.com/rutikshinde28)
-- **LeetCode:** [LeetCode Link](https://leetcode.com/u/_rutik_28/)
+- **GitHub:** [rutikshinde28](https://github.com/rutikshinde28)
+- **LeetCode:** [_rutik_28](https://leetcode.com/u/_rutik_28/)
 
 ---
 
